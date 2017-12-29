@@ -16,3 +16,9 @@ Jason's Software Engineering Note
   - 測(寫測試)
   - 寫
   - 改
+
+ Spectron
+
+- DevOps
+  - Alpha test (for internal)
+  - Beta test (for volunteer)
