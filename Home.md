@@ -17,7 +17,9 @@ Jason's Software Engineering Note
   - 寫
   - 改
 
- Spectron
+- Agile: 縮短回饋週期的時間
+
+- Spectron
 
 - DevOps
   - Alpha test (for internal)
