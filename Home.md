@@ -5,3 +5,14 @@ Jason's Software Engineering Note
 - alltrack Project
   - 需要一個登入介面
     - manager.js
+
+- 個人開發
+  - 想
+  - 寫
+  - 測
+  - 改
+- TDD
+  - 想
+  - 測(寫測試)
+  - 寫
+  - 改
